@@ -20,6 +20,13 @@ Open:
 
 The lender app includes two demo vehicles: `MH02AB1234` and `DL8CAF8086`.
 
+## Case-study deck
+
+The [AutoTrust used-car financing case-study deck](AutoTrust_Used_Car_Financing_Case_Study.pptx)
+covers the problem hypothesis, market landscape, research plan, user segments,
+pain points, MVP prioritisation, system/data flow, wireframes, user journey,
+success metrics, monetisation, distribution, risks and validation roadmap.
+
 ## Interview demo
 
 1. Open this repository folder in **VS Code**. VS Code is the IDE (Integrated Development Environment) used to edit and run the project.
