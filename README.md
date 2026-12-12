@@ -20,6 +20,17 @@ Open:
 
 The lender app includes two demo vehicles: `MH02AB1234` and `DL8CAF8086`.
 
+## Interview demo
+
+1. Open this repository folder in **VS Code**. VS Code is the IDE (Integrated Development Environment) used to edit and run the project.
+2. Open a terminal in VS Code and run `npm.cmd install`, then `npm.cmd run dev`.
+3. Open the Seller app at http://localhost:5173 and paste RC text or upload an RC image.
+4. Review the extracted fields and generate a listing.
+5. Open the Lender app at http://localhost:5174.
+6. Select `MH02AB1234` or `DL8CAF8086`, ask a vehicle-history question, and show the cited evidence.
+
+Use the [prototype boundaries](#prototype-boundaries) to explain exactly what is implemented and what remains a demonstration or future integration.
+
 ## Validate
 
 ```bash
