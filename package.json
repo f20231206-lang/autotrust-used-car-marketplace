@@ -1,0 +1,17 @@
+{
+  "name": "autotrust-marketplace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,SELLER,LENDER -c blue,green,yellow \"npm run dev -w server\" \"npm run dev -w seller\" \"npm run dev -w lender\"",
+    "build": "npm run build -w seller && npm run build -w lender",
+    "test": "npm run test -w server",
+    "check": "npm run test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

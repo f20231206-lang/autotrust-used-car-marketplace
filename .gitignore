@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local Python environment
+.venv/
+
+# Editor settings
+.vscode/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Unrelated presentation workspace
+build_learning_deck.py
+NextStep_Product_Strategy_Deck.pptx
